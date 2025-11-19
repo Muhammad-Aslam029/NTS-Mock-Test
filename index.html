@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nawaz Testing Service | NTS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Nawaz Testing Service</h1>
+            <h3><i>Step Forward To Success</i></h3>
+            <p>Online Quizzes Portal</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <nav>
+            <div class="nav-btn active" data-tab="student-panel">Student Panel</div>
+            <div class="nav-btn" data-tab="admin-login">Admin Login</div>
+        </nav>
+        
+        <!-- Admin Login -->
+        <div id="admin-login" class="tab-content">
+            <div class="card admin-login">
+                <h2>Admin Authentication</h2>
+                <p>Enter admin credentials to access the admin panel</p>
+                <input type="text" id="admin-name" placeholder="Admin Name" required>
+                <input type="password" id="admin-passkey" placeholder="Admin Passkey" required>
+                <button id="login-admin">Login</button>
+                <p id="login-error" style="color: red; display: none;">Invalid credentials. Please try again.</p>
+            </div>
+        </div>
+        
+        <!-- Admin Panel -->
+        <div id="admin-panel" class="tab-content">
+            <div class="card">
+                <h2>Create New Quiz</h2>
+                <form id="quiz-form">
+                    <input type="text" id="quiz-title" placeholder="Quiz Title" required>
+                    <textarea id="quiz-description" placeholder="Quiz Description"></textarea>
+                    
+                    <div id="questions-container">
+                        <!-- Questions will be added here -->
+                    </div>
+                    
+                    <button type="button" id="add-question">Add Question</button>
+                    <button type="submit">Create Quiz</button>
+                </form>
+            </div>
+            
+            <div class="card quiz-list">
+                <h2>Your Quizzes</h2>
+                <div id="quizzes-list">
+                    <!-- Quizzes will be listed here -->
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>Student Results</h2>
+                <div id="results-list">
+                    <!-- Results will be listed here -->
+                </div>
+            </div>
+        </div>
+        
+        <!-- Student Panel -->
+        <div id="student-panel" class="tab-content active">
+            <div class="card">
+                <h2>Take a Quiz</h2>
+                <div id="student-login">
+                    <h3>Student Information</h3>
+                    <input type="text" id="student-name" placeholder="Your Full Name" required>
+                    <input type="tel" id="student-phone" placeholder="Phone Number" required>
+                    <input type="email" id="student-email" placeholder="Email Address" required>
+                    <input type="text" id="quiz-passkey" placeholder="Quiz Passkey" required>
+                    <button id="start-quiz">Start Quiz</button>
+                </div>
+                
+                <div id="quiz-interface" style="display: none;">
+                    <div class="quiz-info">
+                        <h2 id="quiz-title-display"></h2>
+                        <p id="quiz-description-display"></p>
+                    </div>
+                    
+                    <div id="questions-display">
+                        <!-- Questions will be displayed here -->
+                    </div>
+                    
+                    <div class="navigation-buttons">
+                        <button id="prev-question">Previous</button>
+                        <button id="next-question">Next</button>
+                        <button id="submit-quiz">Submit Quiz</button>
+                    </div>
+                </div>
+                
+                <div id="results-display" style="display: none;">
+                    <!-- Results will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
